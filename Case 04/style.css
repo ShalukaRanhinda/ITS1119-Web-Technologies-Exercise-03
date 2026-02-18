@@ -1,0 +1,91 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    height: 100vh;
+}
+
+.card {
+    background-color: white;
+    width: 100vw;
+    height: 100vh;
+}
+
+.header {
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    text-align: left;
+    padding: 15px;
+}
+
+.header p {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.one {
+    background-color: #ff2b06;
+}
+
+.two {
+    background-color: #276ca4;
+}
+
+.three {
+    background-color: #2b2e2b;
+}
+
+.four {
+    background-color: #770404;
+}
+
+.content1 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+
+}
+
+.content2 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(102, 157, 229);
+
+}
+
+.content3 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(87, 81, 81);
+
+}
+
+.content4 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(251, 19, 19);
+
+}
+
+.text {
+    position: absolute;
+    top: calc(50% - 60px);
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+    font-size: 100px;
+}
